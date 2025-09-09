@@ -294,11 +294,6 @@ This project provided deep experience in:
 - **OpenCV**: https://opencv.org/
 - **Python**: https://python.org/
 
-### Connect With Me
-- **LinkedIn**: https://linkedin.com/in/adithya-krishnan-55
-- **GitHub**: https://github.com/adithyakrishnan-55
-- **Email**: adithyakrishnan55@gmail.com
-
 ---
 
 ## 💼 Professional Impact

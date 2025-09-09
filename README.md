@@ -159,12 +159,6 @@ Perfect for:
 - Autonomous systems development
 - Portfolio demonstrations
 
-## 📞 Contact
-
-**Adithya Krishnan**
-- GitHub: [@adithyakrishnan-55](https://github.com/adithyakrishnan-55)
-- LinkedIn: [Adithya Krishnan](https://linkedin.com/in/adithya-krishnan-55)
-- Email: adithyakrishnan55@gmail.com
 
 ## 🙏 Acknowledgments
 
