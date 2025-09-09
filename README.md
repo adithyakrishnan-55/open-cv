@@ -162,9 +162,9 @@ Perfect for:
 ## 📞 Contact
 
 **Adithya Krishnan**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-profile)
-- Email: adithyakrishnan@example.com
+- GitHub: [@adithyakrishnan-55](https://github.com/adithyakrishnan-55)
+- LinkedIn: [Adithya Krishnan](https://linkedin.com/in/adithya-krishnan-55)
+- Email: adithyakrishnan55@gmail.com
 
 ## 🙏 Acknowledgments
 
