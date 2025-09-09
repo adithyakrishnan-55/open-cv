@@ -1,0 +1,74 @@
+# ROS2 Vision System Parameters
+vision_node:
+  ros__parameters:
+    # System Configuration
+    vision_system:
+      debug_mode: true
+      processing_rate: 30.0
+      use_gpu: false
+      max_processing_time: 0.1  # seconds
+      
+    # Camera Configuration
+    camera:
+      width: 640
+      height: 480
+      fps: 30
+      topic: "/camera/image_raw"
+      compressed_topic: "/camera/image_raw/compressed"
+      camera_frame: "camera_link"
+      
+    # Lane Following Parameters
+    lane_following:
+      enabled: true
+      roi_top: 0.4
+      roi_bottom: 0.9
+      canny_low: 50
+      canny_high: 150
+      hough_threshold: 30
+      min_line_length: 50
+      max_line_gap: 20
+      lane_width_pixels: 200
+      steering_gain: 0.005
+      max_steering_angle: 30.0  # degrees
+      
+    # Object Detection Parameters
+    object_detection:
+      enabled: true
+      stop_sign:
+        hue_lower: 0
+        hue_upper: 10
+        sat_lower: 100
+        sat_upper: 255
+        val_lower: 100
+        val_upper: 255
+      traffic_light:
+        red_hue_lower: 0
+        red_hue_upper: 10
+        green_hue_lower: 50
+        green_hue_upper: 70
+      min_contour_area: 500
+      max_contour_area: 50000
+      confidence_threshold: 0.5
+      
+    # Obstacle Avoidance Parameters
+    obstacle_avoidance:
+      enabled: true
+      min_obstacle_area: 1000
+      danger_zone_width: 0.6
+      danger_zone_height: 0.4
+      safety_distance: 0.5  # meters
+      
+    # Navigation Parameters
+    navigation:
+      optical_flow_enabled: true
+      depth_estimation_enabled: false
+      waypoint_detection_enabled: true
+      max_linear_velocity: 0.5  # m/s
+      max_angular_velocity: 1.0  # rad/s
+      
+    # Publishing Topics
+    topics:
+      lane_image: "/vision/lane_detection"
+      objects_image: "/vision/object_detection" 
+      processed_image: "/vision/processed"
+      detection_markers: "/vision/detection_markers"
